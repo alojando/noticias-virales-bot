@@ -1,0 +1,17 @@
+{
+  "_comment": "Cuentas fijas que el bot va a revisar SIEMPRE (además de búsquedas random). Editá este archivo y redeployá con 'npx vercel@latest --prod'. Dejá los arrays vacíos si no querés usar una plataforma.",
+  "_ejemplos": {
+    "x": [{ "handle": "@riverplate", "description": "Club River Plate, contenido del primer equipo" }],
+    "tiktok": [{ "handle": "@argentinaviral_", "description": "Videos virales de Argentina" }],
+    "instagram": [{ "handle": "@infobae", "description": "Noticias Argentina con mucho video" }],
+    "youtube": [{ "handle": "LN+", "url": "https://www.youtube.com/@LNMas", "description": "Canal de noticias LA NACION" }]
+  },
+
+  "x": [],
+
+  "tiktok": [],
+
+  "instagram": [],
+
+  "youtube": []
+}
